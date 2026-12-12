@@ -71,7 +71,7 @@
         },
         "outputId": "bf2abf76-1857-4d2a-fd2c-a0aacd447cc8"
       },
-      "execution_count": 1,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -95,7 +95,7 @@
       "metadata": {
         "id": "sujwpdF1YvKo"
       },
-      "execution_count": 2,
+      "execution_count": null,
       "outputs": []
     },
     {
@@ -110,7 +110,7 @@
         "id": "erN2P0-aY0ZP",
         "outputId": "13453636-1f52-4b4a-fcf1-f43143fd715d"
       },
-      "execution_count": 3,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
