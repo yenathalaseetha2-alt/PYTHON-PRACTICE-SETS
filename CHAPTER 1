@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMjFEU6sYnaVbr+R4ubXtfz",
+      "authorship_tag": "ABX9TyNdKo5z3yPO0qxtOOA2thUV",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -61,12 +61,71 @@
     },
     {
       "cell_type": "code",
-      "source": [],
+      "source": [
+        "pip install art"
+      ],
       "metadata": {
-        "id": "A_MkDDA-ce-a"
+        "id": "A_MkDDA-ce-a",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "bf2abf76-1857-4d2a-fd2c-a0aacd447cc8"
       },
-      "execution_count": null,
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Collecting art\n",
+            "  Downloading art-6.5-py3-none-any.whl.metadata (72 kB)\n",
+            "Downloading art-6.5-py3-none-any.whl (610 kB)\n",
+            "\u001b[2K   \u001b[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\u001b[0m \u001b[32m610.4/610.4 kB\u001b[0m \u001b[31m15.7 MB/s\u001b[0m  \u001b[33m0:00:00\u001b[0m\n",
+            "\u001b[?25hInstalling collected packages: art\n",
+            "Successfully installed art-6.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import art"
+      ],
+      "metadata": {
+        "id": "sujwpdF1YvKo"
+      },
+      "execution_count": 2,
       "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "art.tprint(\"Hello\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "erN2P0-aY0ZP",
+        "outputId": "13453636-1f52-4b4a-fcf1-f43143fd715d"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            " _   _        _  _        \n",
+            "| | | |  ___ | || |  ___  \n",
+            "| |_| | / _ \\| || | / _ \\ \n",
+            "|  _  ||  __/| || || (_) |\n",
+            "|_| |_| \\___||_||_| \\___/ \n",
+            "                          \n",
+            "\n"
+          ]
+        }
+      ]
     }
   ]
 }
