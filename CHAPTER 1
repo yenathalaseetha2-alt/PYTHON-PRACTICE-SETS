@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyPX9A6yqFMM2JKZ/1hA9F+a",
+      "authorship_tag": "ABX9TyMNsvca/uFpZe0Sc7p66Txs",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -136,6 +136,39 @@
             "|_| |_| \\___||_||_| \\___/ \n",
             "                          \n",
             "\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Twinkle, twinkle, little star,\")\n",
+        "print(\"How I wonder what you are!\")\n",
+        "print(\"Up above the world so high,\")\n",
+        "print(\"Like a diamond in the sky.\")\n",
+        "print(\"Twinkle, twinkle, little star,\")\n",
+        "print(\"How I wonder what you are!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "pj6eifqFalX3",
+        "outputId": "58eaafe3-a1c0-4183-f4b3-e3fb9fd3b651"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Twinkle, twinkle, little star,\n",
+            "How I wonder what you are!\n",
+            "Up above the world so high,\n",
+            "Like a diamond in the sky.\n",
+            "Twinkle, twinkle, little star,\n",
+            "How I wonder what you are!\n"
           ]
         }
       ]
