@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMNsvca/uFpZe0Sc7p66Txs",
+      "authorship_tag": "ABX9TyOqQ9JLAUSvBJteAbDrou4a",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -40,6 +40,22 @@
       }
     },
     {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "aSl7Fd9qbdM3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "1.Use RPL and print the table of 5 using it"
+      ],
+      "metadata": {
+        "id": "dqz7UTw8b6k_"
+      }
+    },
+    {
       "cell_type": "code",
       "execution_count": null,
       "metadata": {
@@ -71,6 +87,15 @@
         "for i in range(1,11):\n",
         "  print(f\"5*{i}={5*i}\")\n"
       ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2.Install an external module and use it to perform an operation of your interst"
+      ],
+      "metadata": {
+        "id": "zgZnSxlKbl1X"
+      }
     },
     {
       "cell_type": "code",
@@ -141,6 +166,15 @@
       ]
     },
     {
+      "cell_type": "markdown",
+      "source": [
+        "1.write a program to print twinkle twinkle little star poem in python"
+      ],
+      "metadata": {
+        "id": "k3Q1oreDcFqQ"
+      }
+    },
+    {
       "cell_type": "code",
       "source": [
         "print(\"Twinkle, twinkle, little star,\")\n",
@@ -172,6 +206,72 @@
           ]
         }
       ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "zdlV3D4Pc8KX"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "                                                                                                                                                                                                                        "
+      ],
+      "metadata": {
+        "id": "w7kFkx0Cc_i3"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4.Write a python program to print the contents of the directory using os module search online for the function which does that"
+      ],
+      "metadata": {
+        "id": "YHW88cvmdTO-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import os\n",
+        "\n",
+        "# Display the contents of the current directory\n",
+        "contents = os.listdir()\n",
+        "\n",
+        "print(\"Contents of the directory:\")\n",
+        "for item in contents:\n",
+        "    print(item)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PqF-DVmzbZnf",
+        "outputId": "d17a2fb6-e148-4afb-b9b2-035a134fa216"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "S30WrDW6c-ZX"
+      },
+      "execution_count": null,
+      "outputs": []
     }
   ]
 }
