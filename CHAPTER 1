@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyOqQ9JLAUSvBJteAbDrou4a",
+      "authorship_tag": "ABX9TyO91EBz0pU3fBI3WfJKUzIu",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -237,7 +237,7 @@
       "source": [
         "import os\n",
         "\n",
-        "# Display the contents of the current directory\n",
+        "\n",
         "contents = os.listdir()\n",
         "\n",
         "print(\"Contents of the directory:\")\n",
@@ -248,10 +248,64 @@
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
-        "id": "PqF-DVmzbZnf",
-        "outputId": "d17a2fb6-e148-4afb-b9b2-035a134fa216"
+        "id": "Co7IjI6shUW5",
+        "outputId": "0b7f8ec3-93c0-49cf-96c7-802050f3fd39"
       },
-      "execution_count": 5,
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Display a welcome message\n",
+        "print(\"Hello, World!\")\n",
+        "\n",
+        "# Store a number in a variable\n",
+        "num = 10\n",
+        "\n",
+        "# Display the value of the variable\n",
+        "print(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "wYy5TvfQhlkf",
+        "outputId": "6389ec47-7114-4289-a2be-7486ee9c1486"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, World!\n",
+            "10\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PqF-DVmzbZnf",
+        "outputId": "70a11f3d-18b7-46fc-8e27-047ac929f517"
+      },
+      "execution_count": 7,
       "outputs": [
         {
           "output_type": "stream",
@@ -268,10 +322,24 @@
       "cell_type": "code",
       "source": [],
       "metadata": {
-        "id": "S30WrDW6c-ZX"
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S30WrDW6c-ZX",
+        "outputId": "b80a5d10-bb60-44a9-9d07-20f5db0fc400"
       },
-      "execution_count": null,
-      "outputs": []
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Contents of the directory:\n",
+            ".config\n",
+            "sample_data\n"
+          ]
+        }
+      ]
     }
   ]
 }
